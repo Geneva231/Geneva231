@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hello, I'm Geneva231 🧠
 
-<!--
-**Geneva231/Geneva231** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Game developer · Russian native, Croatian speaker
 
-Here are some ideas to get you started:
+> Hi everyone, I'm an iOS developer. Learning English. Coding in Julia. Big on football. 🐛
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you interested in?**
+Mostly Linux and distributed systems.
+
+**What do you work with?**
+Rust & Linux, SQL, Haskell, TypeScript & React, Elixir, Dart, C++ & Python.
+
+**What are you working on right now?**
+Exploring testing; Learning Go and SQL; Building a local-first app.
+
+_That's all for now — have a great day._
